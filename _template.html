@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- UPDATE: Change to "Activity Name — LF" -->
+  <title>Activity Name — LF</title>
+
+  <!-- Path goes UP one level since we're inside /pages/ -->
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Site header (same across all pages) -->
+  <header class="site-header">
+    <div class="header-inner">
+      <!-- UPDATE: Your name/initials -->
+      <a href="../index.html" class="logo">LF</a>
+      <nav class="tab-nav">
+        <a href="../index.html#summary"    class="tab-btn">Summary</a>
+        <a href="../index.html#skills"     class="tab-btn">Skills</a>
+        <a href="../index.html#projects"   class="tab-btn">Projects</a>
+        <a href="../index.html#experience" class="tab-btn">Experience</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+
+  <!-- ============================================================
+       ACTIVITY HERO
+       ============================================================ -->
+  <section class="activity-hero">
+    <div class="activity-hero-inner">
+
+      <a href="../index.html#projects" class="activity-back">Back to Projects</a>
+
+      <!-- UPDATE: Category label (e.g. "Research", "Athletics", "Music") -->
+      <p class="activity-category">Category</p>
+
+      <!-- UPDATE: Activity title -->
+      <h1 class="activity-title">Activity Title</h1>
+
+      <!-- UPDATE: One-line italic subtitle or tagline -->
+      <p class="activity-subtitle">A brief, evocative subtitle for this activity.</p>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       MAIN CONTENT (two-column: narrative left, sidebar right)
+       ============================================================ -->
+  <div class="activity-content">
+
+    <!-- LEFT COLUMN: Your narrative -->
+    <main class="activity-main">
+
+      <!-- ===== SECTION: Overview ===== -->
+      <h2>Overview</h2>
+
+      <!-- UPDATE: 2–4 paragraphs describing this activity -->
+      <p>
+        <mark class="update-mark">Write a detailed overview of this activity. What is it? How did you get involved? What does it mean to you?</mark>
+      </p>
+
+      <p>
+        <mark class="update-mark">Continue the story. What were the key moments, the turning points, the things you're proudest of?</mark>
+      </p>
+
+
+      <!-- ===== SECTION: Achievements ===== -->
+      <h2>Achievements</h2>
+
+      <ul>
+        <!-- UPDATE: List real achievements. Delete or add as needed. -->
+        <li><mark class="update-mark">[Achievement — be specific: date, place, result]</mark></li>
+        <li><mark class="update-mark">[Achievement]</mark></li>
+        <li><mark class="update-mark">[Achievement]</mark></li>
+        <li><mark class="update-mark">[Achievement]</mark></li>
+      </ul>
+
+      <!-- Optional callout block — great for a quote, stat, or standout moment -->
+      <div class="achievement-block">
+        <p><mark class="update-mark">"A memorable quote, a standout fact, or the headline achievement for this activity."</mark></p>
+        <span class="achievement-source"><mark class="update-mark">— Source or context (e.g. "State Championship, 20XX")</mark></span>
+      </div>
+
+
+      <!-- ===== SECTION: Photos ===== -->
+      <h2>Photos</h2>
+
+      <!--
+        UPDATE: Replace the placeholder comments with real <img> tags.
+        Put your images in /assets/ at the root.
+        Example:
+          <img src="../assets/debate-trophy.jpg" alt="Debate trophy at State 2024" />
+
+        The gallery handles sizing automatically.
+      -->
+      <div class="media-gallery">
+        <!-- <img src="../assets/activity-1.jpg" alt="Description of photo" /> -->
+        <!-- <img src="../assets/activity-2.jpg" alt="Description of photo" /> -->
+        <!-- <img src="../assets/activity-3.jpg" alt="Description of photo" /> -->
+        <p style="color: var(--espresso); font-size: 0.875rem;">
+          <mark class="update-mark">Add images above. Put photo files in /assets/ and update the src paths.</mark>
+        </p>
+      </div>
+
+
+      <!-- ===== SECTION: Videos ===== -->
+      <!--
+        UPDATE: Uncomment and fill in a YouTube or Vimeo embed.
+        To get the embed URL from YouTube:
+          1. Open the video
+          2. Click Share → Embed
+          3. Copy the src URL from the <iframe> tag
+
+        To add multiple videos, copy the entire .video-embed block.
+      -->
+      <h2>Videos</h2>
+
+      <div class="video-embed">
+        <!-- <iframe
+          src="https://www.youtube.com/embed/YOUR_VIDEO_ID"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+          title="UPDATE: Descriptive title for accessibility"
+        ></iframe> -->
+        <p style="position:absolute; inset:0; display:grid; place-items:center; color:var(--cream); font-family:var(--font-display); font-style:italic; background:var(--espresso);">
+          <mark class="update-mark" style="background:rgba(255,243,205,0.15); color:var(--cream);">Add YouTube/Vimeo embed here</mark>
+        </p>
+      </div>
+
+
+      <!-- ===== SECTION: Learn More / Press / Links ===== -->
+      <!--
+        This section is optional. Use it for:
+        - Articles written about you
+        - Program or tournament links
+        - Research paper links
+        - Org website links
+
+        DELETE this section if not needed.
+      -->
+      <h2>Links & Coverage</h2>
+
+      <ul>
+        <!-- UPDATE: Replace with real links -->
+        <li><a href="#"><mark class="update-mark">[Link description, e.g. Tournament results page]</mark></a></li>
+        <li><a href="#"><mark class="update-mark">[Link description]</mark></a></li>
+      </ul>
+
+
+      <!-- ===== ADD MORE SECTIONS AS NEEDED =====
+
+        Copy this block and paste it anywhere above the closing </main>:
+
+        <h2>Section Title</h2>
+        <p>Content here.</p>
+
+      ============================================ -->
+
+    </main>
+
+
+    <!-- RIGHT COLUMN: Sidebar with quick stats and links -->
+    <aside class="activity-sidebar">
+
+      <!-- Stats card -->
+      <div class="sidebar-card">
+        <h3>Quick Stats</h3>
+
+        <!-- UPDATE: Replace with real stats for this activity -->
+        <div class="sidebar-stat">
+          <span class="sidebar-stat-value"><mark class="update-mark">X</mark></span>
+          <span class="sidebar-stat-label"><mark class="update-mark">Stat label (e.g. Tournaments)</mark></span>
+        </div>
+
+        <div class="sidebar-stat">
+          <span class="sidebar-stat-value"><mark class="update-mark">X</mark></span>
+          <span class="sidebar-stat-label"><mark class="update-mark">Stat label</mark></span>
+        </div>
+
+        <div class="sidebar-stat">
+          <span class="sidebar-stat-value"><mark class="update-mark">X</mark></span>
+          <span class="sidebar-stat-label"><mark class="update-mark">Stat label</mark></span>
+        </div>
+
+        <!-- DELETE stat blocks you don't need, or copy to add more -->
+      </div>
+
+      <!-- External links card -->
+      <div class="sidebar-card">
+        <h3>Links</h3>
+        <div class="sidebar-links">
+          <!-- UPDATE: Replace href="#" with real URLs. Delete unused. -->
+          <a href="#" class="sidebar-link"><mark class="update-mark">Organization website</mark></a>
+          <a href="#" class="sidebar-link"><mark class="update-mark">Tournament record</mark></a>
+          <a href="#" class="sidebar-link"><mark class="update-mark">Research paper</mark></a>
+        </div>
+      </div>
+
+      <!--
+        ADD ANOTHER SIDEBAR CARD:
+        Copy this block and paste below:
+
+        <div class="sidebar-card">
+          <h3>Card Title</h3>
+          ... content ...
+        </div>
+      -->
+
+    </aside>
+
+  </div>
+
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a href="../index.html" class="footer-name">LF</a>
+      <span class="footer-sep">·</span>
+      <a href="mailto:you@email.com"><mark class="update-mark">you@email.com</mark></a>
+      <span class="footer-sep">·</span>
+      <span id="footerYear"></span>
+    </div>
+  </footer>
+
+  <script>
+    // Footer year
+    document.getElementById('footerYear').textContent = new Date().getFullYear();
+    // Mobile nav
+    const hamburger = document.getElementById('hamburger');
+    const header = document.querySelector('.site-header');
+    if (hamburger) hamburger.addEventListener('click', () => header.classList.toggle('nav-open'));
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ============================================================
+       UPDATE: Change the title to your name
+       ============================================================ -->
+  <title>LF — Portfolio</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ============================================================
+       SITE HEADER + NAV
+       ============================================================ -->
+  <header class="site-header">
+    <div class="header-inner">
+
+      <!-- UPDATE: Replace with your full name -->
+      <a href="index.html" class="logo">LF</a>
+
+      <nav class="tab-nav" id="tabNav">
+        <button class="tab-btn active" data-tab="summary">Summary</button>
+        <button class="tab-btn" data-tab="skills">Skills</button>
+        <button class="tab-btn" data-tab="projects">Projects</button>
+        <button class="tab-btn" data-tab="experience">Experience</button>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+
+  <!-- ============================================================
+       HERO
+       ============================================================ -->
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="hero-eyebrow">Portfolio</p>
+
+      <!-- UPDATE: Replace with your full name -->
+      <h1 class="hero-name">LF</h1>
+
+      <!-- UPDATE: A one-line description of who you are -->
+      <p class="hero-tagline">
+        Debater. Musician. Researcher. Nonprofit Founder.
+      </p>
+
+      <!-- UPDATE: 2–3 sentences about yourself -->
+      <p class="hero-bio">
+        Recent graduate of <mark class="update-mark">[Your High School]</mark>, 
+        now a freshman at <mark class="update-mark">[Your University]</mark>. 
+        I've spent the last few years competing on stages, conducting research in labs, 
+        rowing on rivers, and building organizations that outlast me. 
+        This is a record of those things.
+      </p>
+
+      <div class="hero-cta">
+        <button class="btn-primary" onclick="switchTab('projects')">Explore My Work</button>
+        <button class="btn-ghost" onclick="switchTab('summary')">About Me</button>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       TAB PANELS
+       ============================================================ -->
+  <main class="tab-content-wrapper">
+
+
+    <!-- ==================== SUMMARY TAB ==================== -->
+    <section class="tab-panel active" id="tab-summary">
+      <div class="section-container">
+
+        <div class="section-header">
+          <span class="section-rule"></span>
+          <h2>Summary</h2>
+        </div>
+
+        <div class="summary-grid">
+
+          <!-- Bio Card -->
+          <div class="summary-card summary-bio">
+            <h3>Who I Am</h3>
+
+            <!-- UPDATE: Write a fuller personal bio (3–5 sentences) -->
+            <p>
+              I'm <mark class="update-mark">[Your Full Name]</mark>, a recent graduate of 
+              <mark class="update-mark">[High School Name]</mark> and incoming freshman at 
+              <mark class="update-mark">[University Name]</mark>, where I'll be studying 
+              <mark class="update-mark">[Your Major / Intended Field]</mark>.
+            </p>
+            <p>
+              Across high school I pursued a range of activities with unusual seriousness — 
+              from national competitive debate to government-contracted research to founding a 
+              nonprofit chapter. I believe the most interesting ideas live at the intersections, 
+              and I've tried to build a life that reflects that.
+            </p>
+
+            <!-- UPDATE: Add any personal detail or philosophy you want to share -->
+            <p>
+              <mark class="update-mark">[Optional: Add a personal sentence — what drives you, 
+              a belief you hold, or what you're excited about next.]</mark>
+            </p>
+          </div>
+
+          <!-- Quick Stats -->
+          <div class="summary-card summary-stats">
+            <h3>At a Glance</h3>
+            <ul class="stats-list">
+              <!-- UPDATE: Edit each stat label and value -->
+              <li>
+                <span class="stat-value"><mark class="update-mark">X</mark></span>
+                <span class="stat-label">Debate Tournaments</span>
+              </li>
+              <li>
+                <span class="stat-value"><mark class="update-mark">X</mark></span>
+                <span class="stat-label">Years Playing Clarinet</span>
+              </li>
+              <li>
+                <span class="stat-value"><mark class="update-mark">X</mark></span>
+                <span class="stat-label">Rowing Seasons</span>
+              </li>
+              <li>
+                <span class="stat-value"><mark class="update-mark">X+</mark></span>
+                <span class="stat-label">Students Taught Through Giveducation</span>
+              </li>
+              <li>
+                <span class="stat-value"><mark class="update-mark">X</mark></span>
+                <span class="stat-label">Research Publications / Projects</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Education -->
+          <div class="summary-card summary-education">
+            <h3>Education</h3>
+            <div class="edu-entry">
+              <div class="edu-meta">
+                <span class="edu-year"><mark class="update-mark">2025–Present</mark></span>
+              </div>
+              <div class="edu-detail">
+                <strong><mark class="update-mark">[University Name]</mark></strong>
+                <p><mark class="update-mark">[Major / College / Expected Graduation Year]</mark></p>
+              </div>
+            </div>
+            <div class="edu-entry">
+              <div class="edu-meta">
+                <span class="edu-year"><mark class="update-mark">20XX–2025</mark></span>
+              </div>
+              <div class="edu-detail">
+                <strong><mark class="update-mark">[High School Name]</mark></strong>
+                <p><mark class="update-mark">[Any honors, GPA, or notable info]</mark></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact -->
+          <div class="summary-card summary-contact">
+            <h3>Contact & Links</h3>
+            <ul class="contact-list">
+              <!-- UPDATE: Replace with your real links/email -->
+              <li>
+                <span class="contact-icon">✉</span>
+                <a href="mailto:you@email.com"><mark class="update-mark">you@email.com</mark></a>
+              </li>
+              <li>
+                <span class="contact-icon">in</span>
+                <a href="#"><mark class="update-mark">linkedin.com/in/yourprofile</mark></a>
+              </li>
+              <li>
+                <span class="contact-icon">gh</span>
+                <a href="#"><mark class="update-mark">github.com/yourusername</mark></a>
+              </li>
+              <!-- ADD more links as needed (personal site, org website, etc.) -->
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==================== SKILLS TAB ==================== -->
+    <section class="tab-panel" id="tab-skills">
+      <div class="section-container">
+
+        <div class="section-header">
+          <span class="section-rule"></span>
+          <h2>Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+
+          <!--
+            HOW TO USE:
+            Each .skill-category is one group. Change the <h3> to rename it.
+            Add or remove <li> items within each group freely.
+            To add a new category, copy one .skill-category block.
+          -->
+
+          <div class="skill-category">
+            <h3>Communication & Rhetoric</h3>
+            <ul>
+              <li>Competitive debate (policy, LD, public forum)</li>
+              <li>Public speaking & oratory</li>
+              <li>Argumentation & logical structuring</li>
+              <li>Debate coaching & curriculum design</li>
+              <!-- UPDATE: Add or remove items -->
+            </ul>
+          </div>
+
+          <div class="skill-category">
+            <h3>Research & Analysis</h3>
+            <ul>
+              <li>Academic research methodology</li>
+              <li>Literature review & synthesis</li>
+              <li><mark class="update-mark">[Specific research tools/software you used]</mark></li>
+              <li><mark class="update-mark">[Lab skills or domain knowledge]</mark></li>
+              <!-- UPDATE: Add specifics from your AFRL and lab work -->
+            </ul>
+          </div>
+
+          <div class="skill-category">
+            <h3>Technical Skills</h3>
+            <ul>
+              <!-- UPDATE: Add any programming languages, software, tools you know -->
+              <li><mark class="update-mark">[Programming language, e.g. Python]</mark></li>
+              <li><mark class="update-mark">[Software or tool, e.g. MATLAB]</mark></li>
+              <li><mark class="update-mark">[Any other technical skills]</mark></li>
+            </ul>
+          </div>
+
+          <div class="skill-category">
+            <h3>Leadership & Organization</h3>
+            <ul>
+              <li>Nonprofit founding & chapter management</li>
+              <li>Volunteer coordination</li>
+              <li>Team leadership (coxswain)</li>
+              <li>Event planning & program development</li>
+              <!-- UPDATE: Add more -->
+            </ul>
+          </div>
+
+          <div class="skill-category">
+            <h3>Music</h3>
+            <ul>
+              <li>Clarinet (classical & <mark class="update-mark">[other genres if any]</mark>)</li>
+              <!-- UPDATE: Add ensemble types, years of study, theory, etc. -->
+              <li><mark class="update-mark">[Ensemble: e.g. Symphony Orchestra]</mark></li>
+              <li><mark class="update-mark">[Achievements or level attained]</mark></li>
+            </ul>
+          </div>
+
+          <div class="skill-category">
+            <h3>Athletics</h3>
+            <ul>
+              <li>Coxswain — race steering, cox box operation</li>
+              <li>Crew communication & race strategy</li>
+              <!-- UPDATE: Add more rowing-specific skills or other sports -->
+            </ul>
+          </div>
+
+          <!--
+            ADD A NEW SKILL CATEGORY:
+            Copy the block below and paste it here, then fill in your content.
+
+            <div class="skill-category">
+              <h3>Category Name</h3>
+              <ul>
+                <li>Skill one</li>
+                <li>Skill two</li>
+              </ul>
+            </div>
+          -->
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==================== PROJECTS TAB ==================== -->
+    <section class="tab-panel" id="tab-projects">
+      <div class="section-container">
+
+        <div class="section-header">
+          <span class="section-rule"></span>
+          <h2>Projects & Activities</h2>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+
+          <!--
+            ============================================================
+            PROJECT CARD TEMPLATE
+            ============================================================
+            Each card represents one activity. When clicked, it expands
+            inline to show more detail. The "Open Full Page" button links
+            to the activity's dedicated page in /pages/.
+
+            HOW TO ADD A NEW CARD:
+            1. Copy one entire .project-card block below.
+            2. Paste it at the end of the .projects-grid div.
+            3. Update all fields marked UPDATE.
+            4. Create a matching page: copy pages/_template.html,
+               rename it to pages/your-activity.html, fill it in.
+            5. Update the data-page attribute to match the new filename.
+            ============================================================
+          -->
+
+          <!-- CARD 1: Competitive Debate -->
+          <div class="project-card" data-page="pages/debate.html">
+            <div class="card-front">
+              <div class="card-label">Activity</div>
+              <!-- UPDATE: Swap for a real image. Put images in /assets/ -->
+              <div class="card-image placeholder-img" style="--ph-text: 'Debate'"></div>
+              <div class="card-info">
+                <h3>Competitive Debate</h3>
+                <!-- UPDATE: One-line description -->
+                <p>Competed in <mark class="update-mark">[formats, e.g. Policy & LD]</mark> debate across <mark class="update-mark">X</mark> tournaments.</p>
+                <div class="card-tags">
+                  <!-- UPDATE: Add relevant tags -->
+                  <span class="tag">Public Forum</span>
+                  <span class="tag"><mark class="update-mark">[Format]</mark></span>
+                </div>
+              </div>
+            </div>
+            <div class="card-expanded">
+              <div class="expanded-body">
+                <h4>Overview</h4>
+                <!-- UPDATE: 2–3 sentence summary -->
+                <p><mark class="update-mark">Describe your debate career: how long, what formats, notable competitions or rounds.</mark></p>
+
+                <h4>Highlights</h4>
+                <ul>
+                  <!-- UPDATE: List key achievements -->
+                  <li><mark class="update-mark">[Achievement, e.g. Semifinalist at State Championships 20XX]</mark></li>
+                  <li><mark class="update-mark">[Achievement]</mark></li>
+                  <li><mark class="update-mark">[Achievement]</mark></li>
+                </ul>
+
+                <div class="expanded-media">
+                  <!-- UPDATE: Add photo thumbnails. Replace # with real image paths. -->
+                  <!-- <img src="assets/debate-1.jpg" alt="Debate tournament" class="media-thumb" /> -->
+                </div>
+
+                <div class="card-actions">
+                  <a href="pages/debate.html" class="btn-primary btn-small">Open Full Page →</a>
+                  <!-- UPDATE: Add external link if relevant -->
+                  <!-- <a href="https://..." class="btn-ghost btn-small" target="_blank">View Record</a> -->
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- CARD 2: Clarinet -->
+          <div class="project-card" data-page="pages/clarinet.html">
+            <div class="card-front">
+              <div class="card-label">Music</div>
+              <div class="card-image placeholder-img" style="--ph-text: 'Clarinet'"></div>
+              <div class="card-info">
+                <h3>Clarinet</h3>
+                <p>Classical musician with <mark class="update-mark">X years</mark> of performance experience.</p>
+                <div class="card-tags">
+                  <span class="tag">Classical</span>
+                  <span class="tag"><mark class="update-mark">[Ensemble / Style]</mark></span>
+                </div>
+              </div>
+            </div>
+            <div class="card-expanded">
+              <div class="expanded-body">
+                <h4>Overview</h4>
+                <p><mark class="update-mark">Describe your clarinet journey: ensembles, teachers, repertoire, performances.</mark></p>
+
+                <h4>Highlights</h4>
+                <ul>
+                  <li><mark class="update-mark">[Achievement]</mark></li>
+                  <li><mark class="update-mark">[Achievement]</mark></li>
+                </ul>
+
+                <div class="expanded-media">
+                  <!-- <img src="assets/clarinet-1.jpg" alt="Performance" class="media-thumb" /> -->
+                </div>
+
+                <div class="card-actions">
+                  <a href="pages/clarinet.html" class="btn-primary btn-small">Open Full Page →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- CARD 3: Rowing / Coxswain -->
+          <div class="project-card" data-page="pages/rowing.html">
+            <div class="card-front">
+              <div class="card-label">Athletics</div>
+              <div class="card-image placeholder-img" style="--ph-text: 'Rowing'"></div>
+              <div class="card-info">
+                <h3>Coxswain — Rowing</h3>
+                <p>Steered and strategized for <mark class="update-mark">[School Name]</mark>'s varsity crew across <mark class="update-mark">X</mark> seasons.</p>
+                <div class="card-tags">
+                  <span class="tag">Varsity</span>
+                  <span class="tag">Coxswain</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-expanded">
+              <div class="expanded-body">
+                <h4>Overview</h4>
+                <p><mark class="update-mark">Describe your time on the rowing team: what a coxswain does, your role, memorable races.</mark></p>
+
+                <h4>Highlights</h4>
+                <ul>
+                  <li><mark class="update-mark">[Achievement, e.g. Regional Championship X place]</mark></li>
+                  <li><mark class="update-mark">[Achievement]</mark></li>
+                </ul>
+
+                <div class="expanded-media">
+                  <!-- <img src="assets/rowing-1.jpg" alt="Rowing" class="media-thumb" /> -->
+                </div>
+
+                <div class="card-actions">
+                  <a href="pages/rowing.html" class="btn-primary btn-small">Open Full Page →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- CARD 4: Giveducation -->
+          <div class="project-card" data-page="pages/giveducation.html">
+            <div class="card-front">
+              <div class="card-label">Nonprofit</div>
+              <div class="card-image placeholder-img" style="--ph-text: 'Giveducation'"></div>
+              <div class="card-info">
+                <h3>Giveducation — Founder</h3>
+                <p>Founded and led the <mark class="update-mark">[City/School]</mark> branch of the Giveducation nonprofit.</p>
+                <div class="card-tags">
+                  <span class="tag">Nonprofit</span>
+                  <span class="tag">Founder</span>
+                  <span class="tag">Education</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-expanded">
+              <div class="expanded-body">
+                <h4>Overview</h4>
+                <p><mark class="update-mark">What is Giveducation? What did your branch do? Who did you serve?</mark></p>
+
+                <h4>Impact</h4>
+                <ul>
+                  <li><mark class="update-mark">[Statistic, e.g. Served X students over X years]</mark></li>
+                  <li><mark class="update-mark">[Achievement]</mark></li>
+                  <li><mark class="update-mark">[Achievement]</mark></li>
+                </ul>
+
+                <div class="expanded-media">
+                  <!-- <img src="assets/giveducation-1.jpg" alt="Giveducation" class="media-thumb" /> -->
+                </div>
+
+                <div class="card-actions">
+                  <a href="pages/giveducation.html" class="btn-primary btn-small">Open Full Page →</a>
+                  <!-- <a href="https://giveducation.org" class="btn-ghost btn-small" target="_blank">Visit Org</a> -->
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- CARD 5: Debate Instructor -->
+          <div class="project-card" data-page="pages/debate-instructor.html">
+            <div class="card-front">
+              <div class="card-label">Teaching</div>
+              <div class="card-image placeholder-img" style="--ph-text: 'Teaching'"></div>
+              <div class="card-info">
+                <h3>Volunteer Debate Instructor</h3>
+                <p>Taught competitive debate to students in and outside of school.</p>
+                <div class="card-tags">
+                  <span class="tag">Volunteer</span>
+                  <span class="tag">Coaching</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-expanded">
+              <div class="expanded-body">
+                <h4>Overview</h4>
+                <p><mark class="update-mark">Describe your teaching: where, who you taught, what you covered, how long you did it.</mark></p>
+
+                <h4>Highlights</h4>
+                <ul>
+                  <li><mark class="update-mark">[Achievement, e.g. Coached X students to first tournament win]</mark></li>
+                  <li><mark class="update-mark">[Achievement]</mark></li>
+                </ul>
+
+                <div class="expanded-media">
+                  <!-- <img src="assets/teach-1.jpg" alt="Teaching" class="media-thumb" /> -->
+                </div>
+
+                <div class="card-actions">
+                  <a href="pages/debate-instructor.html" class="btn-primary btn-small">Open Full Page →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- CARD 6: AFRL Internship -->
+          <div class="project-card" data-page="pages/afrl.html">
+            <div class="card-front">
+              <div class="card-label">Research & Engineering</div>
+              <div class="card-image placeholder-img" style="--ph-text: 'AFRL'"></div>
+              <div class="card-info">
+                <h3>Air Force Research Laboratory</h3>
+                <p>Paid government contractor & research assistant at <mark class="update-mark">[Base Name]</mark> Air Force Base.</p>
+                <div class="card-tags">
+                  <span class="tag">Government</span>
+                  <span class="tag">Research</span>
+                  <span class="tag">Internship</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-expanded">
+              <div class="expanded-body">
+                <h4>Overview</h4>
+                <p><mark class="update-mark">Describe the internship: what lab/division, what problem you were solving, what you built or researched.</mark></p>
+
+                <h4>What I Built</h4>
+                <p><mark class="update-mark">Describe [Product Name] — what it does, the technology, the impact.</mark></p>
+
+                <h4>Highlights</h4>
+                <ul>
+                  <li><mark class="update-mark">[Achievement]</mark></li>
+                  <li><mark class="update-mark">[Achievement]</mark></li>
+                </ul>
+
+                <div class="expanded-media">
+                  <!-- <img src="assets/afrl-1.jpg" alt="AFRL" class="media-thumb" /> -->
+                </div>
+
+                <div class="card-actions">
+                  <a href="pages/afrl.html" class="btn-primary btn-small">Open Full Page →</a>
+                  <!-- <a href="https://..." class="btn-ghost btn-small" target="_blank">Project Link</a> -->
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- CARD 7: Academic Research -->
+          <div class="project-card" data-page="pages/research.html">
+            <div class="card-front">
+              <div class="card-label">Academic Research</div>
+              <div class="card-image placeholder-img" style="--ph-text: 'Research'"></div>
+              <div class="card-info">
+                <h3>Academic Research</h3>
+                <p>Lab research under Prof. <mark class="update-mark">[Name]</mark> + independent research projects.</p>
+                <div class="card-tags">
+                  <span class="tag"><mark class="update-mark">[Field]</mark></span>
+                  <span class="tag">Independent Research</span>
+                </div>
+              </div>
+            </div>
+            <div class="card-expanded">
+              <div class="expanded-body">
+                <h4>Overview</h4>
+                <p><mark class="update-mark">Describe the lab, Professor, and your role. Then describe your independent research — topic, approach, findings.</mark></p>
+
+                <h4>Highlights</h4>
+                <ul>
+                  <li><mark class="update-mark">[Achievement, e.g. Paper accepted to X conference]</mark></li>
+                  <li><mark class="update-mark">[Achievement]</mark></li>
+                </ul>
+
+                <div class="expanded-media">
+                  <!-- <img src="assets/research-1.jpg" alt="Research" class="media-thumb" /> -->
+                </div>
+
+                <div class="card-actions">
+                  <a href="pages/research.html" class="btn-primary btn-small">Open Full Page →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <!--
+            ============================================================
+            ADD A NEW CARD HERE
+            Copy this template and fill it in:
+
+            <div class="project-card" data-page="pages/YOUR-ACTIVITY.html">
+              <div class="card-front">
+                <div class="card-label">Category Label</div>
+                <div class="card-image placeholder-img" style="--ph-text: 'Title'"></div>
+                <div class="card-info">
+                  <h3>Activity Title</h3>
+                  <p>One-sentence description.</p>
+                  <div class="card-tags">
+                    <span class="tag">Tag</span>
+                  </div>
+                </div>
+              </div>
+              <div class="card-expanded">
+                <div class="expanded-body">
+                  <h4>Overview</h4>
+                  <p>Your description here.</p>
+                  <h4>Highlights</h4>
+                  <ul>
+                    <li>Achievement</li>
+                  </ul>
+                  <div class="card-actions">
+                    <a href="pages/YOUR-ACTIVITY.html" class="btn-primary btn-small">Open Full Page →</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            ============================================================
+          -->
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==================== EXPERIENCE TAB ==================== -->
+    <section class="tab-panel" id="tab-experience">
+      <div class="section-container">
+
+        <div class="section-header">
+          <span class="section-rule"></span>
+          <h2>Experience</h2>
+        </div>
+
+        <div class="timeline">
+
+          <!--
+            HOW TO USE THE TIMELINE:
+            Each .timeline-entry is one item.
+            They appear in order, so put most recent first.
+            Copy a block to add a new entry.
+          -->
+
+          <!-- ENTRY 1: University -->
+          <div class="timeline-entry">
+            <div class="timeline-meta">
+              <!-- UPDATE: Date range -->
+              <span class="timeline-date"><mark class="update-mark">2025 — Present</mark></span>
+              <span class="timeline-type">Education</span>
+            </div>
+            <div class="timeline-body">
+              <h3><mark class="update-mark">[University Name]</mark></h3>
+              <h4><mark class="update-mark">[Degree, Major]</mark></h4>
+              <!-- UPDATE: Add notable coursework, activities, honors -->
+              <p><mark class="update-mark">Describe what you're studying and any notable activities, clubs, or honors.</mark></p>
+            </div>
+          </div>
+
+          <!-- ENTRY 2: AFRL Internship -->
+          <div class="timeline-entry">
+            <div class="timeline-meta">
+              <!-- UPDATE: Exact dates -->
+              <span class="timeline-date"><mark class="update-mark">Summer 20XX</mark></span>
+              <span class="timeline-type">Internship</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Air Force Research Laboratory</h3>
+              <h4>Paid Research Assistant & Government Contractor</h4>
+              <!-- UPDATE: Describe your responsibilities -->
+              <p>
+                Worked on-site at <mark class="update-mark">[Base Name]</mark> Air Force Base. 
+                <mark class="update-mark">Describe your work, what you built or researched, who you reported to.</mark>
+              </p>
+              <ul>
+                <li><mark class="update-mark">[Key contribution or achievement]</mark></li>
+                <li><mark class="update-mark">[Key contribution or achievement]</mark></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- ENTRY 3: Academic Research -->
+          <div class="timeline-entry">
+            <div class="timeline-meta">
+              <span class="timeline-date"><mark class="update-mark">20XX — 20XX</mark></span>
+              <span class="timeline-type">Research</span>
+            </div>
+            <div class="timeline-body">
+              <h3><mark class="update-mark">[Lab Name]</mark>, <mark class="update-mark">[Institution]</mark></h3>
+              <h4>Research Assistant under Prof. <mark class="update-mark">[Professor Name]</mark></h4>
+              <p><mark class="update-mark">Describe your role in the lab, what you studied, methods used, and outcomes.</mark></p>
+              <ul>
+                <li><mark class="update-mark">[Key contribution]</mark></li>
+                <li><mark class="update-mark">[Key contribution]</mark></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- ENTRY 4: Giveducation -->
+          <div class="timeline-entry">
+            <div class="timeline-meta">
+              <span class="timeline-date"><mark class="update-mark">20XX — 20XX</mark></span>
+              <span class="timeline-type">Nonprofit</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Giveducation</h3>
+              <h4>Founder, <mark class="update-mark">[City/School]</mark> Branch</h4>
+              <p><mark class="update-mark">How you started the branch, what it does, how it grew.</mark></p>
+              <ul>
+                <li><mark class="update-mark">[Impact stat]</mark></li>
+                <li><mark class="update-mark">[Achievement]</mark></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- ENTRY 5: Debate Instructor -->
+          <div class="timeline-entry">
+            <div class="timeline-meta">
+              <span class="timeline-date"><mark class="update-mark">20XX — 20XX</mark></span>
+              <span class="timeline-type">Volunteer</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Debate Instructor</h3>
+              <h4>Volunteer, <mark class="update-mark">[Organization / School Name(s)]</mark></h4>
+              <p><mark class="update-mark">Who you taught, where, what you covered, outcomes for students.</mark></p>
+            </div>
+          </div>
+
+          <!-- ENTRY 6: Rowing -->
+          <div class="timeline-entry">
+            <div class="timeline-meta">
+              <span class="timeline-date"><mark class="update-mark">20XX — 20XX</mark></span>
+              <span class="timeline-type">Athletics</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Varsity Rowing — Coxswain</h3>
+              <h4><mark class="update-mark">[High School Name]</mark></h4>
+              <p><mark class="update-mark">Your experience as coxswain, seasons, notable races.</mark></p>
+            </div>
+          </div>
+
+          <!-- ENTRY 7: Competitive Debate -->
+          <div class="timeline-entry">
+            <div class="timeline-meta">
+              <span class="timeline-date"><mark class="update-mark">20XX — 20XX</mark></span>
+              <span class="timeline-type">Activity</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Competitive Debate</h3>
+              <h4><mark class="update-mark">[High School Name]</mark> Debate Team</h4>
+              <p><mark class="update-mark">Formats, tournaments, notable results, years on team.</mark></p>
+            </div>
+          </div>
+
+          <!-- ENTRY 8: Clarinet -->
+          <div class="timeline-entry">
+            <div class="timeline-meta">
+              <span class="timeline-date"><mark class="update-mark">20XX — 20XX</mark></span>
+              <span class="timeline-type">Music</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Clarinet</h3>
+              <h4><mark class="update-mark">[Ensemble name(s) / Private study]</mark></h4>
+              <p><mark class="update-mark">Performance groups, notable concerts or auditions, level of study.</mark></p>
+            </div>
+          </div>
+
+          <!--
+            ADD A NEW TIMELINE ENTRY:
+            Copy the block below and paste it in the right chronological position.
+
+            <div class="timeline-entry">
+              <div class="timeline-meta">
+                <span class="timeline-date">20XX — 20XX</span>
+                <span class="timeline-type">Type</span>
+              </div>
+              <div class="timeline-body">
+                <h3>Organization / Role Name</h3>
+                <h4>Title / Position</h4>
+                <p>Description.</p>
+              </div>
+            </div>
+          -->
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <!-- UPDATE: Your name -->
+      <span class="footer-name">LF</span>
+      <span class="footer-sep">·</span>
+      <!-- UPDATE: Your email -->
+      <a href="mailto:you@email.com"><mark class="update-mark">you@email.com</mark></a>
+      <span class="footer-sep">·</span>
+      <span class="footer-year" id="footerYear"></span>
+    </div>
+  </footer>
+
+
+  <script src="main.js"></script>
+</body>
+</html>
